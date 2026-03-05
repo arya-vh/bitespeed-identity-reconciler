@@ -51,6 +51,4 @@ Requests should supply a single `email` or `phoneNumber` value (or both); the se
 
 Contact data is persisted to `contacts.sqlite` in the project root.
 
----
 
-This repository was set up by an AI assistant (GitHub Copilot) with full implementation of the identity reconciliation logic.
